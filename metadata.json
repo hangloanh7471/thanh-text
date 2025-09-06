@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Text Processing Tool",
+  "description": "A web-based tool to manage Gemini API keys and process large blocks of text efficiently by chunking the text and rotating through API keys to avoid rate limits.",
+  "requestFramePermissions": []
+}
